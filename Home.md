@@ -22,6 +22,8 @@ Use Amazon Redshift Spectrum for ad hoc ETL processing.
 Monitor daily ETL health using diagnostic queries.
 
 ## System Improvements
+<b>[Demystifying Redshift — What's Up with My Disks?](https://www.periscopedata.com/blog/disk-based-temporary-tables)</b>The best speedups are achieved when these columns and the intermediate results fit in RAM. These speedups degrade if the intermediate results exceed the available RAM and get written to disk.
+<br>
 <b>[How do I prioritize Redshift queries, or separate ETL queries into different queues?](https://aws.amazon.com/premiumsupport/knowledge-center/redshift-wlm-etl-queues/)</b>
 I want to divide my Amazon Redshift cluster among queries run by different users by putting the queries into separate queues. How do I do that?
 <br><br>
@@ -43,6 +45,8 @@ This tutorial walks you through the process of configuring workload management (
 It’s happened to everyone. Your nightly ETLs didn’t run because someone’s long-running job locked the entire cluster overnight. Now your analysts don’t have the data they need to run daily reports.
 
 To keep this from happening, Redshift allows you to separate ETL queries into their own queue. This gives them a dedicated share of memory and concurrent query slots.
+<b>[Managing Query Load](https://app.periscopedata.com/amazon-redshift-guide/managing-query-load)</b>how to configure and monitor WLM to make the most of your cluster's resources.<br>
+
 
 <b>[UPSERT (Merge) on Amazon Redshift using Staging tables to Replace Existing Rows](http://www.silota.com/blog/amazon-redshift-upsert-support-staging-table-replace-rows/)</b><br>
 <b>[Another example: UPSERT in Amazon Redshif](http://donotforgetitmaster.blogspot.sg/2015/08/upsert-in-amazon-redshift.html)</b><br>
