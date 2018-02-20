@@ -2,6 +2,7 @@ This page is to have all info related to aws redshift.
 (Credit goes to all those who has put efforts to document and share knowledge.. should you want to exclude your links, let me know)
 
 ## Best Practices from AWS:
+<b>[Amazon Redshift Utilities](https://github.com/awslabs/amazon-redshift-utils)</b>This GitHub provides a collection of scripts and utilities that will assist you in getting the best performance possible from Amazon Redshift.<br>
 <b>[Amazon Redshift Best Practices for Designing Tables](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-tables-best-practices.html)</b>
 
 <b>[Amazon Redshift Best Practices for Loading Data](https://docs.aws.amazon.com/redshift/latest/dg/c_loading-data-best-practices.html)</b>
