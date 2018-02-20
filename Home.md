@@ -44,4 +44,9 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[UPSERT (Merge) on Amazon Redshift using Staging tables to Replace Existing Rows](http://www.silota.com/blog/amazon-redshift-upsert-support-staging-table-replace-rows/)</b><br>
 <b>[Another example: UPSERT in Amazon Redshif](http://donotforgetitmaster.blogspot.sg/2015/08/upsert-in-amazon-redshift.html)</b><br>
 
+<b>[Another simple way to remove duplicate data](http://donotforgetitmaster.blogspot.sg/2016/05/another-simple-way-to-find-remove.html)</b><br>
+<b>[ Efficient usage of upload of multiple files to Amazon S3 bucket and parallel copying of those file data into Amazon RedshiftDB](http://donotforgetitmaster.blogspot.sg/2016/05/efficient-usage-of-upload-of-multiple.html)</b><br>
+<b></b><br>
+<b></b><br>
+
 
