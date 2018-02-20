@@ -46,7 +46,7 @@ It’s happened to everyone. Your nightly ETLs didn’t run because someone’s 
 
 To keep this from happening, Redshift allows you to separate ETL queries into their own queue. This gives them a dedicated share of memory and concurrent query slots.
 <b>[Managing Query Load](https://app.periscopedata.com/amazon-redshift-guide/managing-query-load)</b>how to configure and monitor WLM to make the most of your cluster's resources.<br>
-
+<b>[Changing Dist and Sort Keys on Giant Tables in Redshift](https://www.periscopedata.com/blog/changing-dist-and-sort-keys-in-redshift)</b>Keeping your Redshift fast requires maintenance. As your query patterns change you’ll want to update the dist and sort keys to improve performance.And if you’re appending to or updating a table, you need to vacuum it every so often to resort the data and remove dead space.<br>
 
 <b>[UPSERT (Merge) on Amazon Redshift using Staging tables to Replace Existing Rows](http://www.silota.com/blog/amazon-redshift-upsert-support-staging-table-replace-rows/)</b><br>
 <b>[Another example: UPSERT in Amazon Redshif](http://donotforgetitmaster.blogspot.sg/2015/08/upsert-in-amazon-redshift.html)</b><br>
