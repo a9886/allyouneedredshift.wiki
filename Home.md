@@ -24,6 +24,8 @@ Loading data in bulk.
 Use UNLOAD to extract large result sets.
 Use Amazon Redshift Spectrum for ad hoc ETL processing.
 Monitor daily ETL health using diagnostic queries.
+<br>
+<b>[Amazon Redshift Announces Support for Late Binding Views](https://looker.com/blog/how-to-use-late-binding-views-with-amazon-redshift-and-looker)</b>
 
 ## System Improvements
 <b>[Demystifying Redshift — What's Up with My Disks?](https://www.periscopedata.com/blog/disk-based-temporary-tables)</b>The best speedups are achieved when these columns and the intermediate results fit in RAM. These speedups degrade if the intermediate results exceed the available RAM and get written to disk.
