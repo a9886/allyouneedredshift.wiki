@@ -10,7 +10,7 @@ This page is to have all info related to aws redshift.
 <b>[Optimizing for Star Schemas and Interleaved Sorting on Amazon Redshift](https://aws.amazon.com/blogs/big-data/optimizing-for-star-schemas-and-interleaved-sorting-on-amazon-redshift/)</b>Many organizations implement star and snowflake schema data warehouse designs and many BI tools are optimized to work with dimensions, facts, and measure groups. Customers have moved data warehouses of all types to Amazon Redshift with great success.
 The Amazon Redshift team has released support for interleaved sort keys, another powerful option in its arsenal for speeding up queries. Interleaved sort keys can enhance performance on Amazon Redshift data warehouses, especially with large tables. Amazon Redshift performs well on common data models like a star or snowflake schema, third normal form (3NF), and denormalized tables.<br>
 <b>[Best Practices for Data Warehousing with Amazon Redshift | AWS Public Sector Summit 2017](https://www.slideshare.net/AmazonWebServices/best-practices-for-data-warehousing-with-amazon-redshift-aws-public-sector-summit-2017)</b><br>
-<b>[Amazon Redshift Best Practices for Designing Tables](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-tables-best-practices.html)</b>
+<b>[Amazon Redshift Best Practices for Designing Tables](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-tables-best-practices.html)</b><br>
 <b>[Amazon Redshift Best Practices for Loading Data](https://docs.aws.amazon.com/redshift/latest/dg/c_loading-data-best-practices.html)</b>
 
 <b>[Amazon Redshift Best Practices for Designing Queries](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-queries-best-practices.html)</b><br>
@@ -60,5 +60,8 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[ Understanding Interleaved Sort Keys in Amazon Redshift, Part 1](https://blog.chartio.com/posts/understanding-interleaved-sort-keys-in-amazon-redshift-part-1)</b>Recently, Amazon announced interleaved sort keys for Amazon Redshift. Until now, compound sort keys were the only option and, while they deliver incredible performance for workloads that include a common filter on a single dimension known ahead of time, they don't do much to facilitate ad hoc multidimensional analysis.
 <br>
 <b></b><br>
+
+## SQL Queries for Admin
+[redshift admin queries](redshift_admin_queries.sql)
 
 
