@@ -62,6 +62,6 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b></b><br>
 
 ## SQL Queries for Admin
-[redshift admin queries](redshift_admin_queries.sql)
+[redshift admin queries](https://gist.github.com/chenzhan/8a5143bc3f8ad04f3cf4)
 
 
