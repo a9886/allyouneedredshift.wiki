@@ -19,7 +19,10 @@ Monitor daily ETL health using diagnostic queries.
 I want to divide my Amazon Redshift cluster among queries run by different users by putting the queries into separate queues. How do I do that?
 <br><br>
 <b>[Queries to Queues Based on User Groups](https://docs.aws.amazon.com/redshift/latest/dg/cm-c-executing-queries.html)<b>
-
+<br>
+[Defining Query Queues](https://docs.aws.amazon.com/redshift/latest/dg/cm-c-defining-query-queues.html)
+<br>
+[Routing Queries to Queues Based on User Groups and Query Groups](https://docs.aws.amazon.com/redshift/latest/dg/tutorial-wlm-routing-queries-to-queues.html)
 
 <b>[Tutorial: Configuring Workload Management (WLM) Queues to Improve Query Processing](https://docs.aws.amazon.com/redshift/latest/dg/tutorial-configuring-workload-management.html)</b>
 This tutorial walks you through the process of configuring workload management (WLM) in Amazon Redshift. By configuring WLM, you can improve query performance and resource allocation in your cluster.
