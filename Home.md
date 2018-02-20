@@ -2,7 +2,11 @@ This page is to have all info related to aws redshift.
 (Credit goes to all those who has put efforts to document and share knowledge.. should you want to exclude your links, let me know)
 
 ## Best Practices from AWS:
+<b>[Amazon Redshift Best Practices for Designing Tables](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-tables-best-practices.html)</b>
 
+<b>[Amazon Redshift Best Practices for Loading Data](https://docs.aws.amazon.com/redshift/latest/dg/c_loading-data-best-practices.html)</b>
+
+<b>[Amazon Redshift Best Practices for Designing Queries](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-queries-best-practices.html)</b><br><br>
 <b>[Top 8 Best Practices for High-Performance ETL Processing Using Amazon Redshift](https://aws.amazon.com/blogs/big-data/top-8-best-practices-for-high-performance-etl-processing-using-amazon-redshift/) </b>This post guides you through the following best practices for ensuring optimal, consistent runtimes for your ETL processes:
 <br>
 COPY data from multiple, evenly sized files.
@@ -28,9 +32,16 @@ I want to divide my Amazon Redshift cluster among queries run by different users
 This tutorial walks you through the process of configuring workload management (WLM) in Amazon Redshift. By configuring WLM, you can improve query performance and resource allocation in your cluster.
 <br>
 ## **Experience counts...**<br>
+<b>[The Hitchhiker’s Guide to Redshift — part 1: With great power come performance issues](https://blog.atomdata.io/the-hitchhikers-guide-to-redshift-part-1-with-great-power-comes-performance-issues-748d293e0b18)</b><br>
+<b>[The Hitchhiker’s Guide to AWS Redshift — part 2: Let’s cut costs](https://blog.atomdata.io/the-hitchhikers-guide-to-aws-redshift-part-2-let-s-cut-costs-cfdf2d67293b)</b><br>
+<b>[The Hitchhiker’s Guide to AWS Redshift — part 3: Maintenance made easy](https://blog.atomdata.io/the-hitchhikers-guide-to-aws-redshift-part-3-maintenance-made-easy-c0896f9fc51c)</b><br>
+
 <b>[Optimizing Query Management on Redshift](https://www.periscopedata.com/blog/optimizing-query-management-on-redshift)</b>
 It’s happened to everyone. Your nightly ETLs didn’t run because someone’s long-running job locked the entire cluster overnight. Now your analysts don’t have the data they need to run daily reports.
 
 To keep this from happening, Redshift allows you to separate ETL queries into their own queue. This gives them a dedicated share of memory and concurrent query slots.
+
+<b>[UPSERT (Merge) on Amazon Redshift using Staging tables to Replace Existing Rows](http://www.silota.com/blog/amazon-redshift-upsert-support-staging-table-replace-rows/)</b><br>
+<b>[Another example: UPSERT in Amazon Redshif](http://donotforgetitmaster.blogspot.sg/2015/08/upsert-in-amazon-redshift.html)</b><br>
 
 
