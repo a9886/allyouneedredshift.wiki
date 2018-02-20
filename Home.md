@@ -5,11 +5,15 @@ This page is to have all info related to aws redshift.
 <b>[Amazon Redshift Utilities](https://github.com/awslabs/amazon-redshift-utils)</b>This GitHub provides a collection of scripts and utilities that will assist you in getting the best performance possible from Amazon Redshift.<br>
 <b>[Redshift Advance Monitoring](https://github.com/awslabs/amazon-redshift-monitoring)</b>This GitHub project provides an advance monitoring system for Amazon Redshift that is completely serverless, based on AWS Lambda and Amazon CloudWatch. A serverless Lambda function runs on a schedule, connects to the configured Redshift cluster, and generates CloudWatch custom alarms for common possible issues.<br>
 <b>[Quotas and Limits in Amazon Redshift](https://github.com/awsdocs/amazon-redshift-management-guide/blob/master/doc_source/amazon-redshift-limits.md)</b>Amazon Redshift has quotas that limit the total number of nodes that you can provision, and the number of snapshots that you can create; these quotas are per AWS account per region. Amazon Redshift has a default quota for each of these, which are listed at AWS Service Limits. <br>
+<b>[Top 10 Performance Tuning Techniques for Amazon Redshift](https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-techniques-for-amazon-redshift/)</b><br>
+<b>[Best Practices for Micro-Batch Loading on Amazon Redshift](https://aws.amazon.com/blogs/big-data/best-practices-for-micro-batch-loading-on-amazon-redshift/)</b><br>
+<b>[Optimizing for Star Schemas and Interleaved Sorting on Amazon Redshift](https://aws.amazon.com/blogs/big-data/optimizing-for-star-schemas-and-interleaved-sorting-on-amazon-redshift/)</b>Many organizations implement star and snowflake schema data warehouse designs and many BI tools are optimized to work with dimensions, facts, and measure groups. Customers have moved data warehouses of all types to Amazon Redshift with great success.
+The Amazon Redshift team has released support for interleaved sort keys, another powerful option in its arsenal for speeding up queries. Interleaved sort keys can enhance performance on Amazon Redshift data warehouses, especially with large tables. Amazon Redshift performs well on common data models like a star or snowflake schema, third normal form (3NF), and denormalized tables.<br>
+<b>[Best Practices for Data Warehousing with Amazon Redshift | AWS Public Sector Summit 2017](https://www.slideshare.net/AmazonWebServices/best-practices-for-data-warehousing-with-amazon-redshift-aws-public-sector-summit-2017)</b><br>
 <b>[Amazon Redshift Best Practices for Designing Tables](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-tables-best-practices.html)</b>
-
 <b>[Amazon Redshift Best Practices for Loading Data](https://docs.aws.amazon.com/redshift/latest/dg/c_loading-data-best-practices.html)</b>
 
-<b>[Amazon Redshift Best Practices for Designing Queries](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-queries-best-practices.html)</b><br><br>
+<b>[Amazon Redshift Best Practices for Designing Queries](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-queries-best-practices.html)</b><br>
 <b>[Top 8 Best Practices for High-Performance ETL Processing Using Amazon Redshift](https://aws.amazon.com/blogs/big-data/top-8-best-practices-for-high-performance-etl-processing-using-amazon-redshift/) </b>This post guides you through the following best practices for ensuring optimal, consistent runtimes for your ETL processes:
 <br>
 COPY data from multiple, evenly sized files.
@@ -40,7 +44,7 @@ This tutorial walks you through the process of configuring workload management (
 <b>[The Hitchhiker’s Guide to Redshift — part 1: With great power come performance issues](https://blog.atomdata.io/the-hitchhikers-guide-to-redshift-part-1-with-great-power-comes-performance-issues-748d293e0b18)</b><br>
 <b>[The Hitchhiker’s Guide to AWS Redshift — part 2: Let’s cut costs](https://blog.atomdata.io/the-hitchhikers-guide-to-aws-redshift-part-2-let-s-cut-costs-cfdf2d67293b)</b><br>
 <b>[The Hitchhiker’s Guide to AWS Redshift — part 3: Maintenance made easy](https://blog.atomdata.io/the-hitchhikers-guide-to-aws-redshift-part-3-maintenance-made-easy-c0896f9fc51c)</b><br>
-
+<b>[Air BNB : Redshift Performance & Cost](https://medium.com/airbnb-engineering/redshift-performance-cost-b4aa8dc25d75)</b><br>
 <b>[Optimizing Query Management on Redshift](https://www.periscopedata.com/blog/optimizing-query-management-on-redshift)</b>
 It’s happened to everyone. Your nightly ETLs didn’t run because someone’s long-running job locked the entire cluster overnight. Now your analysts don’t have the data they need to run daily reports.
 
@@ -53,7 +57,8 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 
 <b>[Another simple way to remove duplicate data](http://donotforgetitmaster.blogspot.sg/2016/05/another-simple-way-to-find-remove.html)</b><br>
 <b>[ Efficient usage of upload of multiple files to Amazon S3 bucket and parallel copying of those file data into Amazon RedshiftDB](http://donotforgetitmaster.blogspot.sg/2016/05/efficient-usage-of-upload-of-multiple.html)</b><br>
-<b></b><br>
+<b>[ Understanding Interleaved Sort Keys in Amazon Redshift, Part 1](https://blog.chartio.com/posts/understanding-interleaved-sort-keys-in-amazon-redshift-part-1)</b>Recently, Amazon announced interleaved sort keys for Amazon Redshift. Until now, compound sort keys were the only option and, while they deliver incredible performance for workloads that include a common filter on a single dimension known ahead of time, they don't do much to facilitate ad hoc multidimensional analysis.
+<br>
 <b></b><br>
 
 
