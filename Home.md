@@ -1,10 +1,20 @@
 This page is to have all info related to aws redshift.
 (Credit goes to all those who has put efforts to document and share knowledge.. should you want to exclude your links, let me know)
 
-Best Practices from AWS:
+## Best Practices from AWS:
 
+<b>[Top 8 Best Practices for High-Performance ETL Processing Using Amazon Redshift](https://aws.amazon.com/blogs/big-data/top-8-best-practices-for-high-performance-etl-processing-using-amazon-redshift/) </b>This post guides you through the following best practices for ensuring optimal, consistent runtimes for your ETL processes:
+<br>
+COPY data from multiple, evenly sized files.
+Use workload management to improve ETL runtimes.
+Perform table maintenance regularly.
+Perform multiple steps in a single transaction.
+Loading data in bulk.
+Use UNLOAD to extract large result sets.
+Use Amazon Redshift Spectrum for ad hoc ETL processing.
+Monitor daily ETL health using diagnostic queries.
 
-Experience counts...<br>
+## **Experience counts...**<br>
 <b>[Optimizing Query Management on Redshift](https://www.periscopedata.com/blog/optimizing-query-management-on-redshift)</b>
 It’s happened to everyone. Your nightly ETLs didn’t run because someone’s long-running job locked the entire cluster overnight. Now your analysts don’t have the data they need to run daily reports.
 
