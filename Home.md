@@ -62,6 +62,7 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b></b><br>
 
 ## SQL Queries for Admin
-[redshift admin queries](https://gist.github.com/chenzhan/8a5143bc3f8ad04f3cf4)
+[redshift admin queries](https://gist.github.com/chenzhan/8a5143bc3f8ad04f3cf4) <br>
+[more SQL code to get database info](https://github.com/MadKudu/redshift-howto) Managing disk space / Managing queries / Managing connections / Manage query performance / List tables and columns / Managing locks / Managing WLM
 
 
