@@ -68,7 +68,10 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[How We Squeeze The Juice Out Of Redshift](https://www.ironsrc.com/news/how-we-squeeze-the-juice-out-of-redshift/)</b><br>
 <b>[Tips for Starting With Redshift](http://engineering.curalate.com/2016/08/04/tips-for-starting-with-redshift.html)</b><br>
 <b></b><br>
-
+## UDF
+[Introduction to Python UDFs in Amazon Redshift](https://aws.amazon.com/blogs/big-data/introduction-to-python-udfs-in-amazon-redshift/)<br>
+[Amazon Redshift UDFs](https://github.com/awslabs/amazon-redshift-udfs) <br>
+[ Amazon Redshift Scalar User-Defined Functions: A How-To](https://looker.com/blog/amazon-redshift-user-defined-functions)<br>
 ## SQL Queries for Admin
 <b>[AWS Schema Conversion Tool Exports from SQL Server to Amazon Redshift](https://aws.amazon.com/about-aws/whats-new/2017/05/aws-schema-conversion-tool-exports-from-sql-server-to-amazon-redshift/)</b>
 <br>
