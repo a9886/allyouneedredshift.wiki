@@ -4,9 +4,7 @@ SELECT ti.database, <br>
   ti.schema||'.'||ti."table"AS tablename,<br>
   ti.size<br>
 FROM svv_table_info ti;<br>
-<br>
 ## Run the following query to calculate a table’s Minimum Table Size:
-<br>
 WITH <br>
   tbl_ids AS <br>
     (SELECT DISTINCT oid <br>
