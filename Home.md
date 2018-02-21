@@ -2,6 +2,9 @@ This page is to have all info related to aws redshift.
 (Credit goes to all those who has put efforts to document and share knowledge.. should you want to exclude your links, let me know)
 
 ## Best Practices from AWS:
+<b>[Amazon Redshift Database Developer Guide](https://docs.aws.amazon.com/redshift/latest/dg/redshift-dg.pdf)</b><br>
+<b>[Amazon Redshift - Cluster Management Guide - AWS Documentation](https://docs.aws.amazon.com/redshift/latest/mgmt/redshift-mgmt.pdf)</b><br>
+<b>[Big Data Analytics Options on AWS](https://d0.awsstatic.com/whitepapers/Big_Data_Analytics_Options_on_AWS.pdf)</b><br>
 <b>[Amazon Redshift Utilities](https://github.com/awslabs/amazon-redshift-utils)</b>This GitHub provides a collection of scripts and utilities that will assist you in getting the best performance possible from Amazon Redshift.<br>
 <b>[Redshift Advance Monitoring](https://github.com/awslabs/amazon-redshift-monitoring)</b>This GitHub project provides an advance monitoring system for Amazon Redshift that is completely serverless, based on AWS Lambda and Amazon CloudWatch. A serverless Lambda function runs on a schedule, connects to the configured Redshift cluster, and generates CloudWatch custom alarms for common possible issues.<br>
 <b>[Quotas and Limits in Amazon Redshift](https://github.com/awsdocs/amazon-redshift-management-guide/blob/master/doc_source/amazon-redshift-limits.md)</b>Amazon Redshift has quotas that limit the total number of nodes that you can provision, and the number of snapshots that you can create; these quotas are per AWS account per region. Amazon Redshift has a default quota for each of these, which are listed at AWS Service Limits. <br>
