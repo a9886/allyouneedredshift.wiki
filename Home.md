@@ -62,6 +62,8 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[ Efficient usage of upload of multiple files to Amazon S3 bucket and parallel copying of those file data into Amazon RedshiftDB](http://donotforgetitmaster.blogspot.sg/2016/05/efficient-usage-of-upload-of-multiple.html)</b><br>
 <b>[ Understanding Interleaved Sort Keys in Amazon Redshift, Part 1](https://blog.chartio.com/posts/understanding-interleaved-sort-keys-in-amazon-redshift-part-1)</b>Recently, Amazon announced interleaved sort keys for Amazon Redshift. Until now, compound sort keys were the only option and, while they deliver incredible performance for workloads that include a common filter on a single dimension known ahead of time, they don't do much to facilitate ad hoc multidimensional analysis.
 <br>
+<b>[How We Squeeze The Juice Out Of Redshift](https://www.ironsrc.com/news/how-we-squeeze-the-juice-out-of-redshift/)</b><br>
+<b>[Tips for Starting With Redshift](http://engineering.curalate.com/2016/08/04/tips-for-starting-with-redshift.html)</b><br>
 <b></b><br>
 
 ## SQL Queries for Admin
