@@ -68,4 +68,11 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 [redshift admin queries](https://gist.github.com/chenzhan/8a5143bc3f8ad04f3cf4) <br>
 [more SQL code to get database info](https://github.com/MadKudu/redshift-howto) Managing disk space / Managing queries / Managing connections / Manage query performance / List tables and columns / Managing locks / Managing WLM
 
+## Reference Architecture
+<b>[Data Lake on AWS using Talend by cognizant](https://aws.amazon.com/quickstart/architecture/data-lake-with-talend-big-data-platform/)</b><br>
+<b>[Data Lake on AWS using Talend Quick delpoyment guide by Cognizant](https://s3.amazonaws.com/quickstart-reference/datalake/cognizant/talend/latest/doc/data-lake-on-the-aws-cloud-with-talend-big-data-platform.pdf)</b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+
 
