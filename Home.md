@@ -73,13 +73,18 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[AWS Schema Conversion Tool Exports from SQL Server to Amazon Redshift](https://aws.amazon.com/about-aws/whats-new/2017/05/aws-schema-conversion-tool-exports-from-sql-server-to-amazon-redshift/)</b>
 <br>
 <b>[redshift admin queries](https://gist.github.com/chenzhan/8a5143bc3f8ad04f3cf4)</b> <br>
-<b>[more SQL code to get database info](https://github.com/MadKudu/redshift-howto)</b> Managing disk space / Managing queries / Managing connections / Manage query performance / List tables and columns / Managing locks / Managing WLM
-
+<b>[more SQL code to get database info](https://github.com/MadKudu/redshift-howto)</b> Managing disk space / Managing queries / Managing connections / Manage query performance / List tables and columns / Managing locks / Managing WLM<br>
+<b>Disk Usage</b> 
+* `DISTSTYLE EVEN` table with 32 rows and 1,000 INT columns on a 2 node (32 slice cluster) = 1MB * 1,000 * 32 = 32GB minimum storage
+* `DISTSTYLE ALL` table with 32 rows and 1,000 INT columns on a 2 node (32 slice cluster) = 1MB * 1,000 * 2 = 2GB minimum storage<br><br>
+<b>[https://aws.amazon.com/premiumsupport/knowledge-center/redshift-cluster-storage-space/](https://aws.amazon.com/premiumsupport/knowledge-center/redshift-cluster-storage-space/)</b><br>
 ## Reference Architecture
 <b>[Data Lake on AWS using Talend by cognizant](https://aws.amazon.com/quickstart/architecture/data-lake-with-talend-big-data-platform/)</b><br>
 <b>[Data Lake on AWS using Talend Quick delpoyment guide by Cognizant](https://s3.amazonaws.com/quickstart-reference/datalake/cognizant/talend/latest/doc/data-lake-on-the-aws-cloud-with-talend-big-data-platform.pdf)</b><br>
 <b></b><br>
 <b></b><br>
 <b></b><br>
+
+
 
 
