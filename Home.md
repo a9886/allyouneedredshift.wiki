@@ -39,6 +39,8 @@ I want to divide my Amazon Redshift cluster among queries run by different users
 <br>
 [Defining Query Queues](https://docs.aws.amazon.com/redshift/latest/dg/cm-c-defining-query-queues.html)
 <br>
+<b>[query monitoring rules (QMR), a new feature that automates workload management](https://aws.amazon.com/about-aws/whats-new/2017/04/amazon-redshift-announces-query-monitoring-rules-qmr-a-new-feature-that-automates-workload-management-and-a-new-function-to-calculate-percentiles/)</b><br>
+<b>[Redshift Uses Machine Learning to Accelerate Dashboards and Interactive Analysis](https://aws.amazon.com/about-aws/whats-new/2017/11/amazon-redshift-uses-machine-learning-to-accelerate-dashboards-and-interactive-analysis/)</b><br>
 [Routing Queries to Queues Based on User Groups and Query Groups](https://docs.aws.amazon.com/redshift/latest/dg/tutorial-wlm-routing-queries-to-queues.html)
 
 <b>[Tutorial: Configuring Workload Management (WLM) Queues to Improve Query Processing](https://docs.aws.amazon.com/redshift/latest/dg/tutorial-configuring-workload-management.html)</b>
@@ -68,6 +70,7 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b></b><br>
 
 ## SQL Queries for Admin
+[https://aws.amazon.com/about-aws/whats-new/2017/05/aws-schema-conversion-tool-exports-from-sql-server-to-amazon-redshift/](AWS Schema Conversion Tool Exports from SQL Server to Amazon Redshift)<br>
 [redshift admin queries](https://gist.github.com/chenzhan/8a5143bc3f8ad04f3cf4) <br>
 [more SQL code to get database info](https://github.com/MadKudu/redshift-howto) Managing disk space / Managing queries / Managing connections / Manage query performance / List tables and columns / Managing locks / Managing WLM
 
