@@ -27,8 +27,14 @@ Use Amazon Redshift Spectrum for ad hoc ETL processing.
 Monitor daily ETL health using diagnostic queries.
 <br>
 <b>[Amazon Redshift Announces Support for Late Binding Views](https://looker.com/blog/how-to-use-late-binding-views-with-amazon-redshift-and-looker)</b>
-<b>[Views](https://docs.aws.amazon.com/redshift/latest/dg/r_CREATE_VIEW.html)</b>
-
+<b>[Views](https://docs.aws.amazon.com/redshift/latest/dg/r_CREATE_VIEW.html)</b><br>
+<b>[Understanding and analyzing explain plans](http://docs.aws.amazon.com/redshift/latest/dg/c-optimizing-query-performance.html)</b><br>
+<b>[Selecting sort keys](http://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-sort-key.html)</b><br>
+<b>[Selecting best distribution keys](http://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-best-dist-key.html)</b><br>
+<b>[Identifying smallest column size and data set](http://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-smallest-column-size.html)</b><br>
+<b>[Compression](http://docs.aws.amazon.com/redshift/latest/dg/t_Compressing_data_on_disk.html)</b><br>
+<b>[Understanding data distribution](http://docs.aws.amazon.com/redshift/latest/dg/t_Distributing_data.html)</b><br>
+<br>
 ## System Improvements
 <b>[Demystifying Redshift — What's Up with My Disks?](https://www.periscopedata.com/blog/disk-based-temporary-tables)</b>The best speedups are achieved when these columns and the intermediate results fit in RAM. These speedups degrade if the intermediate results exceed the available RAM and get written to disk.
 <br>
@@ -87,6 +93,7 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b></b><br>
 <b></b><br>
 <b></b><br>
+<font color="red">This is some text!</font>
 
 
 
