@@ -1,0 +1,1 @@
+<b>[Qlik Sense SAML with ADFS](https://www.youtube.com/playlist?list=PLRWKt1LuYZ7m-zu9x-sQXnQP94UgyEi2G)</b><br>
