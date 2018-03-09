@@ -90,7 +90,7 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 ## Reference Architecture
 <b>[Data Lake on AWS using Talend by cognizant](https://aws.amazon.com/quickstart/architecture/data-lake-with-talend-big-data-platform/)</b><br>
 <b>[Data Lake on AWS using Talend Quick delpoyment guide by Cognizant](https://s3.amazonaws.com/quickstart-reference/datalake/cognizant/talend/latest/doc/data-lake-on-the-aws-cloud-with-talend-big-data-platform.pdf)</b><br>
-<b></b><br>
+<b>[Redshift Pitfalls And How To Avoid Them](https://heapanalytics.com/blog/engineering/redshift-pitfalls-avoid)</b><br>
 <b></b><br>
 <b></b><br>
 <font color="red">This is some text!</font>
