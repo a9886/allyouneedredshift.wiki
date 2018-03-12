@@ -95,7 +95,7 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[Analyzing Millions of Postgres Query Plans](https://heapanalytics.com/blog/engineering/analyzing-performance-millions-sql-queries-one-special-snowflake)</b><br>
 <b>[The Lazy Analyst's Guide to Amazon Redshift](https://app.periscopedata.com/amazon-redshift-guide/helpful-admin-queries)</b><br>
 <b>[How We Cut Our Redshift Query Response Times by 90% at Verto Analytics](http://www.vertoanalytics.com/how-we-cut-our-redshift-query-response-times-by-90-percent-at-verto-analytics/)</b><br>
-<b></b><br>
+<b>[Improving Redshift Query Performance by Decreasing Network Traffic](http://www.47lining.com/index.php/2016/06/07/improving-redshift-query-performance-by-decreasing-network-traffic/)</b><br>
 <b></b><br>
 <b></b><br>
 <font color="red">This is some text!</font>
