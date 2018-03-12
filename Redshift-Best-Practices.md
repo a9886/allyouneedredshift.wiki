@@ -98,7 +98,7 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[Improving Redshift Query Performance by Decreasing Network Traffic](http://www.47lining.com/index.php/2016/06/07/improving-redshift-query-performance-by-decreasing-network-traffic/)</b><br>
 <b>[Data Lake Foundation on AWS - ready solution](https://aws.amazon.com/quickstart/architecture/data-lake-foundation-with-aws-services/)</b><br>
 <b>[https://aws.amazon.com/quickstart/#dl](https://aws.amazon.com/quickstart/#dl)</b><br>
-<b></b><br>
+<b>[Stackoverflow : glue upsert](https://stackoverflow.com/questions/46228253/aws-glue-to-redshift-is-it-possible-to-replace-update-or-delete-data)</b><br>
 <b></b><br>
 <b></b><br>
 <b></b><br>
