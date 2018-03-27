@@ -1,3 +1,13 @@
 <b>[Qlik Sense SAML with ADFS](https://www.youtube.com/playlist?list=PLRWKt1LuYZ7m-zu9x-sQXnQP94UgyEi2G)</b><br>
 <b>[Python script to connect with Redshift on AWS with SCHEMA support](https://gist.github.com/varver/f6f1ad1a1cfd786f8e374d11fd3dbd4b)</b><br>
 <b>[Using Python to Write a Create Table Statement and Load a CSV into Redshift](https://www.periscopedata.com/blog/python-create-table)</b><br>
+<b>[Building the Periscope Data Cache with Amazon Redshift](https://www.periscopedata.com/blog/building-the-periscope-cache-with-amazon-redshift)</b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
+<b></b><br>
