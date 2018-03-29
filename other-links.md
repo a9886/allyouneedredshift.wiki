@@ -7,7 +7,7 @@
 <b>[Python ETL framework](https://github.com/bailaohe/parade)</b><br>
 <b>[Python for AI](https://github.com/PacktPublishing/Artificial-Intelligence-with-Python)</b><br>
 <b>[ML Python](https://github.com/PacktPublishing/Python-Machine-Learning-Cookbook)</b><br>
-<b></b><br>
+<b>[r - packs](http://blog.yhat.com/posts/10-R-packages-I-wish-I-knew-about-earlier.html)</b><br>
 <b></b><br>
 <b></b><br>
 <b></b><br>
