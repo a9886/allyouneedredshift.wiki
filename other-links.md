@@ -8,6 +8,6 @@
 <b>[Python for AI](https://github.com/PacktPublishing/Artificial-Intelligence-with-Python)</b><br>
 <b>[ML Python](https://github.com/PacktPublishing/Python-Machine-Learning-Cookbook)</b><br>
 <b>[r - packs](http://blog.yhat.com/posts/10-R-packages-I-wish-I-knew-about-earlier.html)</b><br>
-<b></b><br>
+<b>[r](http://seankross.com/2017/05/02/Access-Amazon-Web-Services-in-R.html)</b><br>
 <b></b><br>
 <b></b><br>
