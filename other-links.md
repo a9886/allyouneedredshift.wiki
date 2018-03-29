@@ -4,7 +4,7 @@
 <b>[Building the Periscope Data Cache with Amazon Redshift](https://www.periscopedata.com/blog/building-the-periscope-cache-with-amazon-redshift)</b><br>
 <b>[Using python script for data ETL](https://codeburst.io/using-python-script-for-data-etl-53138c567906)</b><br>
 <b>[Spotify Luigi ](https://github.com/spotify/luigi)</b><br>
-<b></b><br>
+<b>[Python ETL framework](https://github.com/bailaohe/parade)</b><br>
 <b></b><br>
 <b></b><br>
 <b></b><br>
