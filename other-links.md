@@ -5,7 +5,7 @@
 <b>[Using python script for data ETL](https://codeburst.io/using-python-script-for-data-etl-53138c567906)</b><br>
 <b>[Spotify Luigi ](https://github.com/spotify/luigi)</b><br>
 <b>[Python ETL framework](https://github.com/bailaohe/parade)</b><br>
-<b></b><br>
+<b>[Python for AI](https://github.com/PacktPublishing/Artificial-Intelligence-with-Python)</b><br>
 <b></b><br>
 <b></b><br>
 <b></b><br>
