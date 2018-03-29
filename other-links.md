@@ -6,7 +6,7 @@
 <b>[Spotify Luigi ](https://github.com/spotify/luigi)</b><br>
 <b>[Python ETL framework](https://github.com/bailaohe/parade)</b><br>
 <b>[Python for AI](https://github.com/PacktPublishing/Artificial-Intelligence-with-Python)</b><br>
-<b></b><br>
+<b>[ML Python](https://github.com/PacktPublishing/Python-Machine-Learning-Cookbook)</b><br>
 <b></b><br>
 <b></b><br>
 <b></b><br>
