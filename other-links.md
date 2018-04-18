@@ -9,5 +9,8 @@
 <b>[ML Python](https://github.com/PacktPublishing/Python-Machine-Learning-Cookbook)</b><br>
 <b>[r - packs](http://blog.yhat.com/posts/10-R-packages-I-wish-I-knew-about-earlier.html)</b><br>
 <b>[r](http://seankross.com/2017/05/02/Access-Amazon-Web-Services-in-R.html)</b><br>
+<b>[SDK-PHP-Amazon Simple Storage Service](https://docs.aws.amazon.com/aws-sdk-php/v2/guide/service-s3.html)</b><br>
+<b>[S3 -PHP](https://raw.githubusercontent.com/tpyo/amazon-s3-php-class/master/S3.php)</b><br>
+<b></b><br>
 <b></b><br>
 <b></b><br>
