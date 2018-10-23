@@ -102,8 +102,71 @@ To keep this from happening, Redshift allows you to separate ETL queries into th
 <b>[gluw etl example](https://www.dbbest.com/blog/aws-glue-etl-service/)</b><br>
 <b></b><br>
 <b></b><br>
+
 <b></b><br>
 <font color="red">This is some text!</font>
+
+<b></b><br>
+<b></b><br>
+<b>AWS DirectConnect</b><br>
+<font color="red"></font>
+==== References =====
+[1] AWS Direct Connect FAQs - https://urldefense.proofpoint.com/v2/url?u=https-3A__aws.amazon.com_directconnect_faqs_&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=r7wA4VNjLibOan260Fy6A_K6zbZTuQg1X3230UqcEf4&e=
+[2] What is AWS Direct Connect? - Network Requirements - https://urldefense.proofpoint.com/v2/url?u=https-3A__docs.aws.amazon.com_directconnect_latest_UserGuide_Welcome.html-23overview-5Frequirements&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=zD7tP5qSnrFyD7xqDmImJGpaMfuzxV-qmvaumFR3zZc&e=
+[3] AWS Direct Connect console - https://urldefense.proofpoint.com/v2/url?u=https-3A__console.aws.amazon.com_directconnect_&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=yaXff8kK07Au8g0OqUmEtR37qvzlsjELkVDHFtFMluU&e=
+[4] AWS Direct Connect Partner - https://urldefense.proofpoint.com/v2/url?u=https-3A__aws.amazon.com_directconnect_partners_&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=YgUVD4fvM25e8LhE0K5QclZwVeXDmM6Prdks0_h6Yt8&e=
+[5] Requesting Cross Connects at AWS Direct Connect Locations - https://urldefense.proofpoint.com/v2/url?u=https-3A__docs.aws.amazon.com_directconnect_latest_UserGuide_Colocation.html&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=lHbxlvQiucR8R8kwPPydAX6cpGl74_g5wrx2B3SEdik&e=
+[6] How do I provision an AWS Direct Connect connection? - https://urldefense.proofpoint.com/v2/url?u=https-3A__aws.amazon.com_premiumsupport_knowledge-2Dcenter_provision-2Ddirect-2Dconnection_&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=qEu6wYTrAH93WSEU2fCHvzICvR5k8-q9xPIaiHvQLPY&e=
+[7] Getting started with AWS Direct Connect - https://urldefense.proofpoint.com/v2/url?u=https-3A__aws.amazon.com_directconnect_getting-2Dstarted_&d=DwIFaQ&c=eIGjsITfXP_y-DLLX0uEHXJvU8nOHrUK8IrwNKOtkVU&r=EIS0zjO-aLJg6dKv-mo7cyrAKOj-3f5J99aB_FM90iM&m=6Y1jXSWx9p5Fz6SuriMqAUxotCxqezZdQLeQiG1a938&s=a_mAlL1krFmwN7McHvleZpVik2B3JOooZJwT_8WGCJ4&e=
+
+<b></b><br>
+<b>AWS DirectConnect for Redshift</b><br>
+I would like to tell you that all AWS services, including Redshift, can be used with AWS Direct Connect [1].
+
+Before you begin, verify that your office network meets the requirements to use AWS Direct Connect [2]. Once you’ve verified that your office network meets these requirements, you can provision an AWS Direct Connect connection as follows:
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. Sign in to your AWS account, and access the AWS Direct Connect console [3].
+2. In the navigation pane, choose Connections, and then choose Create Connection.
+3. Give your connection a meaningful name.
+4. Choose a location from the Location drop-down list. If your network does not already extend to an existing location, consider contacting an AWS Direct Connect Partner [4]. AWS Direct Connect Partners may be able to extend your network to an existing location.
+5. Choose your preferred port speed of either 1 Gbps or 10 Gbps.
+6. Choose Create.
+
+Your new connection will be visible in the Connections pane with a State of requested. The AWS Direct Connect team will review your request within 72 hours. Once the request is approved you can download your Letter of Authorization - Connecting Facility Assignment (LOA-CFA) directly from the console by selecting the link "Download LOA-CFA." After you have downloaded the LOA-CFA, you need to complete your cross-network connection (also known as a cross connect) as described at Requesting Cross Connects at AWS Direct Connect Locations [5]. See Requesting Cross Connects at AWS Direct Connect Locations [5] for information on how to contact particular providers. Once your request is granted, you can create a virtual interface.
+
+To Create a private virtual interface:
+1. In the AWS Direct Connect console, choose Virtual Interfaces from the navigation pane, and then choose Create Virtual Interface.
+2. Choose either a public or private virtual interface.
+3. Choose the connection that you want to associate this virtual interface with.
+4. Give the virtual interface a meaningful name.
+5. Specify the Virtual Interface Owner by selecting My AWS Account or by entering the name of another AWS account.
+6. For VGW, choose the virtual gateway that you want to associate with this connection. If you intend to set up a private virtual interface, you must associate the VPN with a virtual gateway. For more information, see Adding a Hardware Virtual Private Gateway to Your VPC.
+7. For VLAN, specify a VLAN ID that is not allocated for use on your local network.
+Note: Avoid using VLAN 1, as this is generally reserved for management functionality.
+8. For BGP ASN, type an autonomous system number (ASN).
+Note: Use of a private ASN (such as 65000) is recommended. Before you designate a private ASN number, ensure that this number is not already reserved for use by another virtual interface on your local network.
+9. Choose Continue.
+10. Your virtual interface status will be in a pending state until it is provisioned. Once provisioned, it will change status to the down state.
+11. Select your new virtual interface and then select the option Download Router Configuration. The router configuration contains the BGP configuration options that must be applied to your router to enable access to the new virtual interface.
+
+To Create a public virtual interface
+1. In the AWS Direct Connect console, choose Virtual Interfaces from the navigation pane, and then choose Create Virtual Interface.
+2. Specify a Public virtual interface.
+3. Choose the connection that you created earlier and associate this connection with the new public virtual interface.
+4. Provide a meaningful name for this virtual interface.
+5. Specify the Virtual Interface Owner by selecting My AWS Account or by entering the name of another AWS account.
+6. Select a VLAN that is not currently in use on your network.
+7. For Your router peer IP and Amazon router peer IP, choose two public IP addresses owned by your business. If you do not own two public IP addresses to associate with your router IP and the Amazon router peer IP, contact AWS support to obtain the necessary public IP addresses.
+8. Choose a BGP ASN.
+9. For Prefixes you want to advertise, specify those public networks behind your on-premises router that you want to advertise to AWS via BGP.
+Note: AWS will verify your ownership of the specified public IP addresses within 72 hours. Ownership verification is required before these IP addresses can be added to the route table whitelist maintained and used by AWS.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+
 
 
 
