@@ -11,6 +11,6 @@
 <b>[r](http://seankross.com/2017/05/02/Access-Amazon-Web-Services-in-R.html)</b><br>
 <b>[SDK-PHP-Amazon Simple Storage Service](https://docs.aws.amazon.com/aws-sdk-php/v2/guide/service-s3.html)</b><br>
 <b>[S3 -PHP](https://raw.githubusercontent.com/tpyo/amazon-s3-php-class/master/S3.php)</b><br>
-<b></b><br>
+<b>[Redshift Pitfalls And How To Avoid Them](https://heap.io/blog/engineering/redshift-pitfalls-avoid)</b><br>
 <b></b><br>
 <b></b><br>
